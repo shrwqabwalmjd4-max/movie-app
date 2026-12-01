@@ -1,0 +1,15 @@
+@import "tailwindcss";
+:root {
+  --bg-page: cornsilk;
+  --surface-card: white;
+  --accent-main: indianred;
+  --accent-warm: burlywood;
+  --accent-pop: crimson;
+  --text-dark: black;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-dark);
+  font-family: system-ui, -apple-system, sans-serif;
+}
